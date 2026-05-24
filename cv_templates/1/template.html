@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nguyen Van A - Back End Developer</title>
+    <meta name="cv-role" content="back-end-developer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Paths below are relative to cvs/<role>/ — do not open this file directly -->
+    <link id="template-css" rel="stylesheet" href="../../cv_templates/1/style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<!-- data-templates: comma-separated list of all available template numbers, e.g. "1,2,3" -->
+<body data-templates="1">
+
+    <a href="../../index.html" class="back-btn">← Home</a>
+    <button type="button" class="export-btn" onclick="exportPDF()">Export PDF</button>
+
+    <div class="cv-container" id="cv">
+
+        <!-- ═══════════════════════════════════════════════
+             HEADER — Tên, chức danh, thông tin liên hệ
+        ═══════════════════════════════════════════════ -->
+        <header class="cv-header">
+            <!-- Họ tên VIẾT HOA, ví dụ: NGUYỄN VĂN A -->
+            <h1>NGUYEN VAN A</h1>
+            <!-- Chức danh IN HOA -->
+            <p class="subtitle">BACK END DEVELOPER</p>
+            <div class="contact-info">
+                <!-- Số điện thoại -->
+                <span>0123456789</span>
+                <span class="dot">•</span>
+                <!-- Email -->
+                <span>email@gmail.com</span>
+                <br>
+                <!-- Link GitHub — xóa dòng này nếu không có -->
+                <a href="https://github.com/username" target="_blank" rel="noopener noreferrer">https://github.com/username</a>
+            </div>
+        </header>
+
+        <div class="cv-body">
+
+            <!-- ═══════════════════════════════════════
+                 LEFT: Education + Skills
+            ═══════════════════════════════════════ -->
+            <div class="cv-col-left">
+
+                <!-- EDUCATION -->
+                <section class="cv-section">
+                    <h2>EDUCATION</h2>
+                    <div class="entry">
+                        <div class="entry-header">
+                            <!-- Tên trường — Khoa/Viện -->
+                            <strong>University Name — Faculty Name</strong>
+                            <!-- Thời gian: MM/YYYY - MM/YYYY -->
+                            <span class="date">09/2019 - 06/2023</span>
+                        </div>
+                        <!-- Bằng cấp và chuyên ngành -->
+                        <p>Bachelor of Engineering in Computer Science</p>
+                        <!-- GPA — xóa nếu không muốn hiển thị -->
+                        <p><em>GPA: 3.5/4.0</em></p>
+                    </div>
+                </section>
+
+                <!-- SKILLS — 2 cột trong template 1 -->
+                <section class="cv-section">
+                    <h2>SKILLS</h2>
+                    <div class="skills-grid">
+                        <ul>
+                            <!-- Nhóm kỹ năng cột trái -->
+                            <li><strong>Languages:</strong> Python, Java</li>
+                            <li><strong>Database:</strong> PostgreSQL, MySQL</li>
+                            <li><strong>Frameworks:</strong> FastAPI, Spring Boot</li>
+                        </ul>
+                        <ul>
+                            <!-- Nhóm kỹ năng cột phải -->
+                            <li><strong>Tools:</strong> Git, Docker, CI/CD</li>
+                            <li><strong>Cloud:</strong> AWS (EC2, S3)</li>
+                            <li><strong>Languages:</strong> English (TOEIC 700)</li>
+                        </ul>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- ═══════════════════════════════════════
+                 RIGHT: Work Experience + Projects
+            ═══════════════════════════════════════ -->
+            <div class="cv-col-right">
+
+                <!-- WORK EXPERIENCE — mới nhất để trên -->
+                <section class="cv-section">
+                    <h2>WORK EXPERIENCE</h2>
+
+                    <!-- Vị trí gần nhất -->
+                    <div class="entry">
+                        <div class="entry-header">
+                            <!-- Chức danh — Tên công ty -->
+                            <strong>Back End Developer — Company Name</strong>
+                            <span class="date">01/2024 - Present</span>
+                        </div>
+                        <ul>
+                            <!-- Mỗi bullet: 1 đóng góp cụ thể + impact -->
+                            <li>Describe what you built or improved, and the impact</li>
+                            <li>Describe a key responsibility or achievement</li>
+                            <li>Tools/technologies used in this role</li>
+                        </ul>
+                    </div>
+
+                    <!-- Vị trí trước — nhân bản block này nếu cần -->
+                    <div class="entry">
+                        <div class="entry-header">
+                            <strong>Junior Developer — Previous Company</strong>
+                            <span class="date">06/2023 - 12/2023</span>
+                        </div>
+                        <ul>
+                            <li>Describe responsibility or contribution</li>
+                            <li>Tools used</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- PERSONAL PROJECTS — nhân bản entry nếu cần thêm dự án -->
+                <section class="cv-section">
+                    <h2>PERSONAL PROJECTS</h2>
+
+                    <div class="entry">
+                        <div class="entry-header">
+                            <!-- Tên dự án -->
+                            <strong>Project Name</strong>
+                            <span class="date">MM/YYYY - MM/YYYY</span>
+                        </div>
+                        <ul>
+                            <li>Brief description of what the project does</li>
+                            <li>Key technical decision or architecture highlight</li>
+                            <li>Tools: list technologies used</li>
+                            <!-- Link GitHub — xóa nếu không có -->
+                            <li>GitHub: <a href="https://github.com/username/project" target="_blank" rel="noopener noreferrer">https://github.com/username/project</a></li>
+                        </ul>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="../../shared/cv-export.js"></script>
+    <script src="../../shared/cv-switch.js"></script>
+
+</body>
+</html>

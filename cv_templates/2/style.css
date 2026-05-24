@@ -1,0 +1,406 @@
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+    background: #f0f0f0;
+    color: #333;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Back button ── */
+.back-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    z-index: 1000;
+    padding: 10px 16px;
+    border-radius: 6px;
+    background: rgba(0, 0, 0, 0.45);
+    transition: background 0.2s;
+}
+
+.back-btn:hover {
+    background: rgba(0, 0, 0, 0.65);
+}
+
+/* ── Export button ── */
+.export-btn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #292320;
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+    transition: background 0.2s;
+}
+
+.export-btn:hover {
+    background: #1a1210;
+}
+
+/* ── CV container ── */
+.cv-container {
+    max-width: 800px;
+    margin: 40px auto 60px;
+    background: #fff;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* ── Header — 2 cột khớp với cv-body ── */
+.cv-header {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    border-bottom: none;
+    padding: 0;
+    text-align: left;
+}
+
+.cv-header-left {
+    background: #e8e0d8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 22px;
+}
+
+.cv-header-right {
+    background: #292320;
+    padding: 32px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.cv-header h1 {
+    font-size: 36px;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: 3px;
+    margin-bottom: 4px;
+    font-feature-settings: "kern" 1;
+}
+
+.cv-header .subtitle {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 5px;
+    color: #c9b99a;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+.cv-header .contact-info {
+    font-size: 12.5px;
+    color: #c8bdb4;
+    line-height: 1.9;
+}
+
+.cv-header .contact-info .dot {
+    margin: 0 8px;
+    color: #7a6a60;
+}
+
+.cv-header .contact-info a {
+    color: #c8bdb4;
+    text-decoration: none;
+}
+
+.cv-header .contact-info a:hover {
+    text-decoration: underline;
+}
+
+/* ── Two-column body ── */
+.cv-body {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+}
+
+.cv-col-left {
+    background: #f2ece5;
+    padding: 28px 22px;
+}
+
+.cv-col-right {
+    background: #fff;
+    padding: 28px 36px;
+}
+
+/* ── Sections (override template 1 border-bottom approach) ── */
+.cv-section {
+    border-bottom: none;
+    margin-bottom: 24px;
+    padding-bottom: 0;
+}
+
+.cv-section:last-child,
+.cv-col-left .cv-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.cv-section h2 {
+    font-size: 10.5px;
+    font-weight: 700;
+    color: #292320;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-bottom: 1.5px solid #292320;
+    padding-bottom: 7px;
+    margin-bottom: 14px;
+}
+
+/* ── Entry ── */
+.entry {
+    margin-bottom: 16px;
+}
+
+.entry:last-child {
+    margin-bottom: 0;
+}
+
+.entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 5px;
+    gap: 10px;
+}
+
+.entry-header strong {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+.date {
+    font-size: 12px;
+    font-weight: 500;
+    color: #888;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.entry > p {
+    font-size: 12.5px;
+    color: #444;
+    margin-bottom: 2px;
+}
+
+.entry > p em {
+    font-style: italic;
+    color: #666;
+}
+
+.entry ul {
+    font-size: 12.5px;
+    color: #444;
+    padding-left: 18px;
+    margin-top: 4px;
+    line-height: 1.65;
+}
+
+.entry ul li {
+    margin-bottom: 4px;
+}
+
+.entry a {
+    color: #292320;
+    text-decoration: none;
+    word-break: break-all;
+}
+
+.entry a:hover {
+    text-decoration: underline;
+}
+
+/* ── Avatar ── */
+.cv-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: #d4c9be;
+    margin: 0 auto 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 3px solid #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.cv-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.cv-avatar-initials {
+    font-size: 22px;
+    font-weight: 700;
+    color: #6a5a50;
+    letter-spacing: 1px;
+    user-select: none;
+}
+
+/* ── Left column overrides ── */
+.cv-col-left .entry-header {
+    flex-direction: column;
+    gap: 1px;
+}
+
+.cv-col-left .entry-header strong {
+    font-size: 13px;
+}
+
+/* Skills: single column in narrow sidebar */
+.cv-col-left .skills-grid {
+    display: block;
+}
+
+.cv-col-left .skills-grid ul {
+    list-style: disc;
+    padding-left: 16px;
+    font-size: 12.5px;
+    color: #444;
+    margin-bottom: 0;
+}
+
+.cv-col-left .skills-grid ul li {
+    margin-bottom: 5px;
+}
+
+/* ── Responsive (mobile) ── */
+@media (max-width: 640px) {
+    .cv-body {
+        grid-template-columns: 1fr;
+    }
+
+    .cv-header {
+        grid-template-columns: 1fr;
+    }
+
+    .cv-header-left {
+        padding: 24px 20px;
+    }
+
+    .cv-header-right {
+        padding: 20px;
+    }
+
+    .cv-header h1 {
+        font-size: 28px;
+        letter-spacing: 2px;
+    }
+
+    .cv-col-left {
+        padding: 22px 20px;
+    }
+
+    .cv-col-right {
+        padding: 22px 20px;
+    }
+
+    .cv-col-left .entry-header {
+        flex-direction: column;
+    }
+
+    .export-btn {
+        top: 10px;
+        right: 10px;
+        padding: 8px 14px;
+        font-size: 13px;
+    }
+
+    .back-btn {
+        top: 10px;
+        left: 10px;
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+}
+
+/* ── PDF single-page export mode ── */
+#cv.exporting {
+    box-shadow: none;
+    margin: 0;
+    max-width: 794px;
+}
+
+#cv.exporting .cv-header-left {
+    padding: 20px 18px;
+}
+
+#cv.exporting .cv-header-right {
+    padding: 24px 32px;
+}
+
+#cv.exporting .cv-header h1 {
+    font-size: 30px;
+}
+
+#cv.exporting .cv-col-left {
+    padding: 20px 18px;
+}
+
+#cv.exporting .cv-col-right {
+    padding: 20px 28px;
+}
+
+#cv.exporting .cv-section {
+    margin-bottom: 16px;
+}
+
+#cv.exporting .entry {
+    margin-bottom: 10px;
+}
+
+#cv.exporting .entry ul {
+    line-height: 1.5;
+}
+
+#cv.exporting .entry ul li {
+    margin-bottom: 2px;
+}
+
+/* ── Print / PDF export ── */
+@media print {
+    .export-btn,
+    .back-btn {
+        display: none;
+    }
+
+    body {
+        background: #fff;
+    }
+
+    .cv-container {
+        box-shadow: none;
+        margin: 0;
+        max-width: 100%;
+    }
+
+    .cv-section,
+    .entry {
+        page-break-inside: avoid;
+    }
+}

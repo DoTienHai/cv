@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đỗ Tiến Hải - Back End Developer</title>
+    <meta name="cv-role" content="back-end-developer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link id="template-css" rel="stylesheet" href="../../cv_templates/1/style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-templates="1,2">
+
+    <a href="../../index.html" class="back-btn">← Home</a>
+    <button type="button" class="export-btn" onclick="exportPDF()">Export PDF</button>
+
+    <div class="cv-container" id="cv">
+
+        <header class="cv-header">
+            <div class="cv-header-left">
+                <div class="cv-avatar">
+                    <span class="cv-avatar-initials">ĐTH</span>
+                    <!-- <img src="avatar.jpg" alt="Avatar"> -->
+                </div>
+            </div>
+            <div class="cv-header-right">
+                <h1>ĐỖ TIẾN HẢI</h1>
+                <p class="subtitle">BACK END DEVELOPER</p>
+                <div class="contact-info">
+                    <span>0386756091</span>
+                    <span class="dot">•</span>
+                    <span>hai.mda01@gmail.com</span>
+                    <br>
+                    <a href="https://github.com/DoTienHai" target="_blank" rel="noopener noreferrer">https://github.com/DoTienHai</a>
+                </div>
+            </div>
+        </header>
+
+        <div class="cv-body">
+
+            <!-- LEFT: Education + Skills -->
+            <div class="cv-col-left">
+
+                <section class="cv-section">
+                    <h2>EDUCATION</h2>
+                    <div class="entry">
+                        <div class="entry-header">
+                            <strong>Hanoi University of Science and Technology — School of Electrical and Electronic Engineering</strong>
+                            <span class="date">09/2019 - 04/2024</span>
+                        </div>
+                        <p>Bachelor of Engineering in Control Engineering and Automation</p>
+                        <p><em>GPA: 3.23/4.0</em></p>
+                    </div>
+                </section>
+
+                <section class="cv-section">
+                    <h2>SKILLS</h2>
+                    <div class="skills-grid">
+                        <ul>
+                            <li><strong>Backend:</strong> Python · FastAPI</li>
+                            <li><strong>Database:</strong> PostgreSQL</li>
+                            <li><strong>ORM / Migrations:</strong> SQLAlchemy · Alembic</li>
+                            <li><strong>Testing:</strong> pytest · pytest-asyncio · httpx</li>
+                            <li><strong>Libraries:</strong> slowapi · Pandas · Openpyxl</li>
+                        </ul>
+                        <ul>
+                            <li><strong>DevOps:</strong> Docker · GitHub Actions · Git · SVN</li>
+                            <li><strong>Architecture:</strong> REST API · MVCS</li>
+<li><strong>Project Management:</strong> Jira</li>
+                            <li><strong>AI Tools:</strong> Claude (Anthropic) · GitHub Copilot</li>
+                            <li><strong>English:</strong> TOEIC 555</li>
+                        </ul>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- RIGHT: Work Experience + Projects -->
+            <div class="cv-col-right">
+
+                <section class="cv-section">
+                    <h2>WORK EXPERIENCE</h2>
+
+                    <div class="entry">
+                        <div class="entry-header">
+                            <strong>Software Developer (Team Leader) — FPT Software</strong>
+                            <span class="date">04/2025 - Present</span>
+                        </div>
+                        <ul>
+                            <li>Led a 5-person development team, overseeing delivery quality and sprint progress; team ranked #1 in output quality among 6 teams on the project</li>
+                            <li>Designed and implemented Python backend tooling to automate the project-wide development pipeline, integrating tools into daily team workflows</li>
+                            <li>Reduced per-milestone effort by 5% across Detail Design, Unit Test, and Integration Test phases through systematic Python automation</li>
+                            <li>Maintained version control and release tracking with Git throughout the project lifecycle</li>
+                        </ul>
+                    </div>
+
+                    <div class="entry">
+                        <div class="entry-header">
+                            <strong>Software Developer — FPT Software</strong>
+                            <span class="date">04/2024 - 04/2025</span>
+                        </div>
+                        <ul>
+                            <li>Developed application features for Honda Motor automotive display systems</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="cv-section">
+                    <h2>PERSONAL PROJECTS</h2>
+
+                    <div class="entry">
+                        <div class="entry-header">
+                            <strong>MathBattle — Real-Time Math Game (Full-Stack)</strong>
+                            <span class="date">05/2026 - Present</span>
+                        </div>
+                        <ul>
+                            <li>Designed and built a REST API backend from scratch using <strong>FastAPI</strong> with async <strong>PostgreSQL</strong> (asyncpg), serving real-time PvP math battles, daily quests, and a global leaderboard</li>
+                            <li>Implemented JWT-based authentication with email verification (SendGrid), rate limiting (slowapi), and input validation (Pydantic)</li>
+                            <li>Managed relational database schema and migrations with <strong>SQLAlchemy + Alembic</strong>; wrote integration tests with pytest-asyncio + httpx</li>
+                            <li>Built the mobile frontend in React Native (Expo) + TypeScript + Redux Toolkit, connected to the REST API via Axios</li>
+                            <li>Backend: <a href="https://github.com/DoTienHai/MathBattle-BE" target="_blank" rel="noopener noreferrer">github.com/DoTienHai/MathBattle-BE</a> · Frontend: <a href="https://github.com/DoTienHai/MathBattle-FE" target="_blank" rel="noopener noreferrer">github.com/DoTienHai/MathBattle-FE</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="entry">
+                        <div class="entry-header">
+                            <strong>MyEnglish Desktop App</strong>
+                            <span class="date">11/2025 - 02/2026</span>
+                        </div>
+                        <ul>
+                            <li>Built a Python desktop application for English self-study: vocabulary learning with spaced repetition and reading practice</li>
+                            <li>Designed SQLite3 database schema; applied <strong>MVCS</strong> architecture for clean separation of data, business logic, and presentation layers</li>
+                            <li>Set up a CI pipeline with <strong>GitHub Actions</strong>: automated tests run on every commit, reports published to GitHub Pages</li>
+                            <li>GitHub: <a href="https://github.com/DoTienHai/MyEnglish" target="_blank" rel="noopener noreferrer">github.com/DoTienHai/MyEnglish</a> · Report: <a href="https://dotienhai.github.io/MyEnglish/" target="_blank" rel="noopener noreferrer">dotienhai.github.io/MyEnglish</a></li>
+                        </ul>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="../../shared/cv-export.js"></script>
+    <script src="../../shared/cv-switch.js"></script>
+
+</body>
+</html>

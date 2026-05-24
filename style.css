@@ -1,0 +1,174 @@
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+    background: #f5f5f7;
+    color: #333;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Home page ── */
+.home-container {
+    max-width: 860px;
+    margin: 60px auto 80px;
+    padding: 0 24px;
+}
+
+.home-header {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 36px 40px;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.07);
+    margin-bottom: 36px;
+    border-left: 4px solid #7B2FBE;
+}
+
+.home-avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: #7B2FBE;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 1px;
+    flex-shrink: 0;
+}
+
+.home-info h1 {
+    font-size: 26px;
+    font-weight: 800;
+    color: #1a1a1a;
+    margin-bottom: 4px;
+}
+
+.home-tagline {
+    font-size: 11px;
+    font-weight: 600;
+    color: #7B2FBE;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.home-contacts {
+    font-size: 13px;
+    color: #555;
+}
+
+.home-contacts a {
+    color: #7B2FBE;
+    text-decoration: none;
+}
+
+.home-contacts a:hover {
+    text-decoration: underline;
+}
+
+.home-contacts .dot {
+    margin: 0 8px;
+    color: #ccc;
+}
+
+/* ── CV list section ── */
+.list-section-title {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: #7B2FBE;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.cv-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+.cv-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.cv-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 24px rgba(123, 47, 190, 0.15);
+}
+
+.cv-card-accent {
+    height: 4px;
+    background: #7B2FBE;
+}
+
+.cv-card-body {
+    padding: 24px;
+}
+
+
+.cv-card-title {
+    font-size: 17px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 6px;
+}
+
+.cv-card-tags {
+    font-size: 12.5px;
+    color: #888;
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+.cv-card-updated {
+    font-size: 11.5px;
+    color: #bbb;
+    margin-bottom: 20px;
+}
+
+.cv-card-btn {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #7B2FBE;
+    text-decoration: none;
+    border: 1.5px solid #7B2FBE;
+    padding: 7px 18px;
+    border-radius: 6px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.cv-card-btn:hover {
+    background: #7B2FBE;
+    color: #fff;
+}
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+    .home-container {
+        margin: 24px auto 40px;
+        padding: 0 16px;
+    }
+
+    .home-header {
+        flex-direction: column;
+        text-align: center;
+        padding: 28px 24px;
+        gap: 16px;
+    }
+}

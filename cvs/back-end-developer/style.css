@@ -1,0 +1,17 @@
+/* Back End Developer — CV-specific overrides */
+/* Inherits from ../../shared/cv-base.css */
+/* Add custom styles below */
+
+.template-switcher {
+    position: fixed !important;
+    top: 20px !important;
+    right: 150px !important;
+    left: auto !important;
+    transform: none !important;
+}
+
+@media print {
+    .template-switcher {
+        display: none !important;
+    }
+}

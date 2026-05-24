@@ -1,0 +1,5 @@
+exports/
+*.pdf
+.claude/settings.local.json
+profile
+docs
